@@ -38,6 +38,7 @@
         "Name[tr]": "“Şifre Çöz” hizmet menüsü",
         "Name[ug]": "«شىفىر يېشىش» مۇلازىمەت تىزىملىكى",
         "Name[uk]": "Службове меню «Розшифрувати»",
+        "Name[uz]": "'Şifrdan çiqariş' xizmat menyusi",
         "Name[zh_TW]": "「解密」服務選單",
         "ServiceTypes": [
             "KFileItemAction/Plugin"

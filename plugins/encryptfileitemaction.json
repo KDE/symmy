@@ -38,6 +38,7 @@
         "Name[tr]": "“Şifrele” hizmet menüsü",
         "Name[ug]": "«شىفىرلاش» مۇلازىمەت تىزىملىكى",
         "Name[uk]": "Службове меню «Зашифрувати»",
+        "Name[uz]": "'Şifrlaş' xizmat menyusi",
         "Name[zh_TW]": "「加密」服務選單",
         "ServiceTypes": [
             "KFileItemAction/Plugin"
