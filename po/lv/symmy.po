@@ -1,0 +1,168 @@
+# Latvian translation for symmy.
+# This file is distributed under the same license as the symmy package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: symmy\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:55+0000\n"
+"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: plugins/decryptfileitemaction.cpp:32
+#, kde-format
+msgctxt "@action:inmenu Decrypt action in Dolphin context menu"
+msgid "Decrypt"
+msgstr "Atšifrēt"
+
+#: plugins/encryptfileitemaction.cpp:42
+#, kde-format
+msgctxt "@action:inmenu Encrypt action in Dolphin context menu"
+msgid "Encrypt"
+msgstr "Šifrēt"
+
+#: src/compositejob.cpp:61
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Encryption operation failed. Please check whether the <application>gpg-"
+"agent</application> process is running."
+msgstr ""
+"Šifrēšana neizdevās. Pārbaudiet, vai darbojas process <application>gpg-"
+"agent</application>."
+
+#: src/compositejob.cpp:87
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Decryption operation failed. Please check whether the decryption key is "
+"correct.<nl/>You should also check whether the <application>gpg-agent</"
+"application> process is running."
+msgstr ""
+"Atšifrēšana neizdevās. Pārbaudiet, vai atšifrēšanas atslēga ir pareiza.<nl/"
+">Pārbaudiet arī, vai darbojas process <application>gpg-agent</application>."
+
+#: src/compositejob.cpp:90
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Could not decrypt the following ciphertexts.<nl/>Please check whether the "
+"decryption key is correct."
+msgstr ""
+"Neizdevās atšifrēt šos šifrtekstus.<nl/>Pārbaudiet, vai atšifrēšanas atslēga "
+"ir pareiza."
+
+#: src/compositejob.cpp:130
+#, kde-format
+msgid "Asking Passphrase"
+msgstr "Paroles pieprasīšana"
+
+#: src/compositejob.cpp:134
+#, kde-format
+msgid "Please supply a password or passphrase to be used as encryption key."
+msgstr "Ievadiet paroli vai paroles frāzi, ko lietot kā šifrēšanas atslēgu."
+
+#: src/compositejob.cpp:139
+#, kde-format
+msgid "Please supply a password or passphrase to be used as decryption key."
+msgstr "Ievadiet paroli vai paroles frāzi, ko lietot kā atšifrēšanas atslēgu."
+
+#: src/compositejob.cpp:160
+#, kde-format
+msgctxt "description of an encryption job"
+msgid "Encrypting"
+msgstr "Šifrē"
+
+#: src/compositejob.cpp:161
+#, kde-format
+msgctxt "File used as input of the encryption algorithm"
+msgid "Plaintext"
+msgstr "Atklātais teksts"
+
+#: src/compositejob.cpp:162
+#, kde-format
+msgctxt "File created by the encryption algorithm"
+msgid "Ciphertext"
+msgstr "Šifrteksts"
+
+#: src/compositejob.cpp:164
+#, kde-format
+msgctxt "description of a decryption job"
+msgid "Decrypting"
+msgstr "Atšifrē"
+
+#: src/compositejob.cpp:165
+#, kde-format
+msgctxt "File used as input of the decryption algorithm"
+msgid "Ciphertext"
+msgstr "Šifrteksts"
+
+#: src/compositejob.cpp:166
+#, kde-format
+msgctxt "File created by the decryption algorithm"
+msgid "Plaintext"
+msgstr "Atklātais teksts"
+
+#: src/main.cpp:27
+#, kde-format
+msgctxt "display name for 'symmy' binary"
+msgid "GPG Symmetric Encryption Frontend"
+msgstr "GPG simetriskās šifrēšanas priekšsistēma"
+
+#: src/main.cpp:28
+#, kde-format
+msgid "Encrypt/decrypt one ore more files using GPG symmetric encryption."
+msgstr "Šifrēt/atšifrēt vienu vai vairākas datnes ar GPG simetrisko šifrēšanu."
+
+#: src/main.cpp:28
+#, kde-format
+msgid "(c) 2017 Elvis Angelaccio"
+msgstr "(c) 2017 Elvis Angelaccio"
+
+#: src/main.cpp:29
+#, kde-format
+msgid "Elvis Angelaccio"
+msgstr "Elvis Angelaccio"
+
+#: src/main.cpp:33
+#, kde-format
+msgid "List of files to encrypt or decrypt."
+msgstr "Šifrējamo vai atšifrējamo datņu saraksts."
+
+#: src/main.cpp:35
+#, kde-format
+msgid ""
+"Encrypt the given list of files (this is the default if there are no other "
+"options)."
+msgstr ""
+"Šifrēt norādīto datņu sarakstu (tas ir noklusējums, ja nav citu opciju)."
+
+#: src/main.cpp:37
+#, kde-format
+msgid "Decrypt the given list of files."
+msgstr "Atšifrēt norādīto datņu sarakstu."
+
+#: src/main.cpp:46
+#, kde-format
+msgctxt "--encrypt and --decrypt are CLI args, don't translate them"
+msgid "Error: either --encrypt or --decrypt, not both."
+msgstr "Kļūda: jānorāda vai nu --encrypt, vai --decrypt, nevis abi."
